@@ -1,0 +1,3052 @@
+[
+ {
+  "id": "paturu-neelakanteswara-rao",
+  "name": "Paturu Neelakanteswara Rao",
+  "department": "Civil Engineering",
+  "cabin": "D 114",
+  "official": false,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "n-rajesh",
+  "name": "N Rajesh",
+  "department": "Chemistry",
+  "cabin": "B 101",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "morapakala-srinivas",
+  "name": "Morapakala Srinivas",
+  "department": "Mechanical Engineering",
+  "cabin": "E 206",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "dipak-kumar-satpathi",
+  "name": "Dipak Kumar Satpathi",
+  "department": "Mathematics",
+  "cabin": "H 026",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "dharmarajan-sriram",
+  "name": "Dharmarajan Sriram",
+  "department": "Pharmacy",
+  "cabin": "B 224",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "chittaranjanhota",
+  "name": "Chittaranjan Hota",
+  "department": "Computer Science & Information Systems",
+  "cabin": "H 137",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "vidya-rajesh",
+  "name": "Vidya Rajesh",
+  "department": "Biological Sciences",
+  "cabin": "A 116",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "p-yogeeswari",
+  "name": "P Yogeeswari",
+  "department": "Pharmacy",
+  "cabin": "A 020",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "p-k-thiruvikraman",
+  "name": "P K Thiruvikraman",
+  "department": "Physics",
+  "cabin": "A 220",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "i-sreedhar-hod",
+  "name": "I Sreedhar",
+  "department": "Chemical Engineering",
+  "cabin": "D 206",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "v-vinayaka-ram",
+  "name": "V Vinayaka Ram",
+  "department": "Civil Engineering",
+  "cabin": "D 121",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "rgururaj",
+  "name": "R Gururaj",
+  "department": "Computer Science & Information Systems",
+  "cabin": "H 103",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "jalaiah-nandanavanam",
+  "name": "Nandanavanam Jalaiah",
+  "department": "Mechanical Engineering",
+  "cabin": "E 103",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "d-purnima",
+  "name": "D Purnima",
+  "department": "Chemical Engineering",
+  "cabin": "D 203",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "anupam-bhattacharya",
+  "name": "Anupam Bhattacharya",
+  "department": "Chemistry",
+  "cabin": "B 117",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "g-geethakumari",
+  "name": "G Geethakumari",
+  "department": "Computer Science & Information Systems",
+  "cabin": "H 122",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "prof-amit-kumar-gupta",
+  "name": "Amit Kumar Gupta",
+  "department": "Mechanical Engineering",
+  "cabin": "E 201",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "prof-jayati-ray-dutta",
+  "name": "Jayati Ray Dutta",
+  "department": "Biological Sciences",
+  "cabin": "A 118",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "a-vasan",
+  "name": "Vasan Arunachalam",
+  "department": "Civil Engineering",
+  "cabin": "D 117",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "kannan-ramaswamy",
+  "name": "Kannan Ramaswamy",
+  "department": "Physics",
+  "cabin": "A 201",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "kumar-pranav-narayan",
+  "name": "Kumar Pranav Narayan",
+  "department": "Biological Sciences",
+  "cabin": "B 206",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "komaragiri-srinivasa-raju",
+  "name": "Komaragiri Srinivasa Raju",
+  "department": "Civil Engineering",
+  "cabin": "D 107",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "k-v-g-chandra-sekhar",
+  "name": "K V G Chandra Sekhar",
+  "department": "Chemistry",
+  "cabin": "B 120",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "srinivasa-prakash-regalla",
+  "name": "Srinivasa Prakash Regalla",
+  "department": "Mechanical Engineering",
+  "cabin": "E 116",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "aravinda-n-raghavan",
+  "name": "Aravinda Narayanan Raghavan",
+  "department": "Physics",
+  "cabin": "A 216",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "m-g-prasuna",
+  "name": "Prasuna M G",
+  "department": "Humanities and Social Sciences",
+  "cabin": "K 133",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "bivuduttamishra",
+  "name": "Bivudutta Mishra",
+  "department": "Mathematics",
+  "cabin": "H 025",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "bharihara-venkataraman",
+  "name": "B. Harihara Venkataraman",
+  "department": "Physics",
+  "cabin": "A 206",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "kota-venkata-ratnam",
+  "name": "Kota Venkata Ratnam",
+  "department": "Mathematics",
+  "cabin": "H 018",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "ptv-praveen-kumar",
+  "name": "Praveen Kumar P T V",
+  "department": "Mathematics",
+  "cabin": "H 020",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "prof-p-sankar-ganesh",
+  "name": "Sankar Ganesh P",
+  "department": "Biological Sciences",
+  "cabin": "A 119",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "pradyumn-kumar-sahoo",
+  "name": "Pradyumn Kumar Sahoo",
+  "department": "Mathematics",
+  "cabin": "H 016",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "jayanty-subbalakshmi",
+  "name": "Subbalakshmi Jayanty",
+  "department": "Chemistry",
+  "cabin": "B 121",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "meenakshi-viswanathan",
+  "name": "Meenakshi V",
+  "department": "Physics",
+  "cabin": "A 219",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "krishnan-rangan",
+  "name": "Krishnan Rangan",
+  "department": "Chemistry",
+  "cabin": "B 107",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "punna-rao-ravi",
+  "name": "Punna Rao Ravi",
+  "department": "Pharmacy",
+  "cabin": "A 004",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "syed-ershad-ahmed",
+  "name": "Syed Ershad Ahmed",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "H 203",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "china-hussain-yaganti",
+  "name": "China Hussain Yaganti",
+  "department": "Economics & Finance",
+  "cabin": "K 215",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "bvvsn-prabhakar-rao",
+  "name": "Bvvsn Prabhakar Rao",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "H 229",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "kurra-suresh",
+  "name": "Kurra Suresh",
+  "department": "Mechanical Engineering",
+  "cabin": "E 101",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "jagadeesh-anmala",
+  "name": "Jagadeesh Anmala",
+  "department": "Civil Engineering",
+  "cabin": "D 105",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "prof-jeevan-jaidi",
+  "name": "Jeevan Jaidi",
+  "department": "Mechanical Engineering",
+  "cabin": "E 119",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "prof-balaji-gopalan",
+  "name": "Balaji Gopalan",
+  "department": "Chemistry",
+  "cabin": "B 119",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "manab-chakravarty",
+  "name": "Manab Chakravarty",
+  "department": "Chemistry",
+  "cabin": "B 219",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "a-sajeli-begum",
+  "name": "A Sajeli Begum",
+  "department": "Pharmacy",
+  "cabin": "A 001",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "aruna-malapati",
+  "name": "Aruna Malapati",
+  "department": "Computer Science & Information Systems",
+  "cabin": "H 132",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "tsl-radhika",
+  "name": "Sai Lakshmi Radhika Tantravahi",
+  "department": "Mathematics",
+  "cabin": "H 003",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "nlbhanu-murthy",
+  "name": "Lalita Bhanu Murthy Neti",
+  "department": "Computer Science & Information Systems",
+  "cabin": "H 119",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "dr-k-rajitha",
+  "name": "K Rajitha",
+  "department": "Civil Engineering",
+  "cabin": "D 106",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "prof-venkata-vamsi-krishna-venuganti",
+  "name": "Venkata Vamsi Krishna Venuganti",
+  "department": "Pharmacy",
+  "cabin": "A 005",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "balaji-krishnamurthy",
+  "name": "Balaji Krishnamurthy",
+  "department": "Chemical Engineering",
+  "cabin": "D 217",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "ramesh-adusumalli",
+  "name": "Ramesh Adusumalli",
+  "department": "Chemical Engineering",
+  "cabin": "D 207",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "dr-n-suresh-kumar-reddy",
+  "name": "Narala Suresh Kumar Reddy",
+  "department": "Mechanical Engineering",
+  "cabin": "E 105",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "v-satya-narayana-murthy",
+  "name": "Satya Narayana Murthy Vemulapati",
+  "department": "Physics",
+  "cabin": "A 217",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "murari-r-r-varma",
+  "name": "Murari Raja Raja Varma",
+  "department": "Civil Engineering",
+  "cabin": "D 101",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "sashideep-gutti",
+  "name": "Sashideep Gutti",
+  "department": "Physics",
+  "cabin": "A 207",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "prof-srikanta-dinda",
+  "name": "Srikanta Dinda",
+  "department": "Chemical Engineering",
+  "cabin": "D 215",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "chetan-kumar",
+  "name": "Chetan Kumar Vudadha",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "H 231",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "swati-alok",
+  "name": "Swati Alok",
+  "department": "Economics & Finance",
+  "cabin": "K 211",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "chandu-parimi",
+  "name": "Chandu Parimi",
+  "department": "Civil Engineering",
+  "cabin": "D 222",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "aruna-lolla",
+  "name": "Aruna Lolla",
+  "department": "Humanities and Social Sciences",
+  "cabin": "K 105",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "prof-tathagata-ray",
+  "name": "Tathagata Ray",
+  "department": "Computer Science & Information Systems",
+  "cabin": "H 127",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "subhendu-kumar-sahoo",
+  "name": "Subhendu Kumar Sahoo",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "H 213",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "dr-nitin-rameshrao-kotkunde",
+  "name": "Nitin Rameshrao Kotkunde",
+  "department": "Mechanical Engineering",
+  "cabin": "E 108",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "maya-vinai",
+  "name": "Maya Vinai",
+  "department": "Humanities and Social Sciences",
+  "cabin": "K 129",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "k-v-s-shiva-chaitanya",
+  "name": "Venkata Sesha Shiv Chaitanya Kamarajugadda",
+  "department": "Physics",
+  "cabin": "A 202/2",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "ramakrishnan-ganesan",
+  "name": "Ramakrishnan Ganesan",
+  "department": "Chemistry",
+  "cabin": "B 104",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "sridev-mohapatra",
+  "name": "Sridev Mohapatra",
+  "department": "Biological Sciences",
+  "cabin": "A 120",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "amit-nag",
+  "name": "Amit Nag",
+  "department": "Chemistry",
+  "cabin": "B 103",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "alivelu-manga-parimi",
+  "name": "Alivelu Manga Parimi",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "H 206",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "prof-naga-mohan-kommu",
+  "name": "Naga Mohan Kommu",
+  "department": "Biological Sciences",
+  "cabin": "A 103",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "asrarul-haque",
+  "name": "Asrarul Haque",
+  "department": "Physics",
+  "cabin": "A 205",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "sounak-roy",
+  "name": "Sounak Roy",
+  "department": "Chemistry",
+  "cabin": "B 112",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "prasant-kumar-pattnaik",
+  "name": "Prasant Kumar Pattnaik",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "H 207",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "prof-karthik-venkateshan",
+  "name": "Karthik Venkateshan",
+  "department": "Chemical Engineering",
+  "cabin": "D 220",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "rahul-nigam",
+  "name": "Rahul Nigam",
+  "department": "Physics",
+  "cabin": "A 204",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "sandip-shridharrao-deshmukh",
+  "name": "Sandip Shridharrao Deshmukh",
+  "department": "Mechanical Engineering",
+  "cabin": "E 215",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "manish-kumar",
+  "name": "Manish Kumar",
+  "department": "Mathematics",
+  "cabin": "H 021",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "durgesh-chandra-pathak",
+  "name": "Durgesh Chandra Pathak",
+  "department": "Economics & Finance",
+  "cabin": "K 221",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "sarmistha-banik",
+  "name": "Sarmistha Banik",
+  "department": "Physics",
+  "cabin": "A 214",
+  "official": false,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "debasri-bandyopadhyay",
+  "name": "Debasri Bandyopadhyay",
+  "department": "Biological Sciences",
+  "cabin": "A 104",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "sudatta-banerjee",
+  "name": "Sudatta Banerjee",
+  "department": "Economics & Finance",
+  "cabin": "K 216",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "phaneendra-kiran-chaganti",
+  "name": "Phaneendra Kiran Chaganti",
+  "department": "Mechanical Engineering",
+  "cabin": "E 120",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "prof-swati-biswas",
+  "name": "Swati Biswas",
+  "department": "Pharmacy",
+  "cabin": "B 223",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "jaganmohan-jonnalagadda",
+  "name": "Jaganmohan Jonnalagadda",
+  "department": "Mathematics",
+  "cabin": "H 031",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "prof-durba-roy",
+  "name": "Durba Roy",
+  "department": "Chemistry",
+  "cabin": "B 217",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "sumit-kumar-vishwakarma",
+  "name": "Sumit Kumar Vishwakarma",
+  "department": "Mathematics",
+  "cabin": "H 023",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "prof-vikranth-kumar-surasani",
+  "name": "Vikranth Kumar Surasani",
+  "department": "Chemical Engineering",
+  "cabin": "D 301",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "balaram-ghosh",
+  "name": "Balaram Ghosh",
+  "department": "Pharmacy",
+  "cabin": "A 016",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "onkar-prakash-kulkarni",
+  "name": "Onkar P Kulkarni",
+  "department": "Pharmacy",
+  "cabin": "A 015",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "naraparaju-kishore-kumar",
+  "name": "Naraparaju Kishore Kumar",
+  "department": "Mathematics",
+  "cabin": "H 017",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "amrita-priyadarshini",
+  "name": "Amrita Priyadarshini",
+  "department": "Mechanical Engineering",
+  "cabin": "E 118",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "arti-dhar",
+  "name": "Arti Dhar",
+  "department": "Pharmacy",
+  "cabin": "A 003",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "runa-kumari",
+  "name": "Runa Kumari",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "H 208",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "santosh-kumar-mahapatra",
+  "name": "Santosh Kumar Mahapatra",
+  "department": "Humanities and Social Sciences",
+  "cabin": "K 127",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "venkateswaran-rajgopalan",
+  "name": "Venkateswaran Rajagopalan",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "H 202",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "archana-srivastava",
+  "name": "Archana Srivastava",
+  "department": "Economics & Finance",
+  "cabin": "K 201",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "prof-sabareesh-geetha-rajasekharan",
+  "name": "Sabareesh Geetha Rajasekharan",
+  "department": "Mechanical Engineering",
+  "cabin": "E 114",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "r-parameshwaran",
+  "name": "R Parameshwaran",
+  "department": "Mechanical Engineering",
+  "cabin": "E 216",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "sumit-kumar-chatterjee",
+  "name": "Sumit Kumar Chatterjee",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "H 205",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "satish-kumar-dubey",
+  "name": "Satish Kumar Dubey",
+  "department": "Mechanical Engineering",
+  "cabin": "E 205",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "mohan-sc",
+  "name": "Mohan S C",
+  "department": "Civil Engineering",
+  "cabin": "D 119",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "sharan-gopal",
+  "name": "Sharan Gopal",
+  "department": "Mathematics",
+  "cabin": "H 022",
+  "official": false,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "soumya-j",
+  "name": "Soumya J",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "H 237",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "anasua-guharay",
+  "name": "Anasua Guharay",
+  "department": "Civil Engineering",
+  "cabin": "D 118",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "arkamitra-kar",
+  "name": "Arkamitra Kar",
+  "department": "Civil Engineering",
+  "cabin": "D 221",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "sridhar-raju",
+  "name": "Sridhar R",
+  "department": "Civil Engineering",
+  "cabin": "D 325",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "arshad-javed",
+  "name": "Arshad Javed",
+  "department": "Mechanical Engineering",
+  "cabin": "E 102",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "supradeepan",
+  "name": "Supradeepan K",
+  "department": "Mechanical Engineering",
+  "cabin": "E 107",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "sanket-goel",
+  "name": "Sanket Goel",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "J 221 & J 222",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "sujith-r",
+  "name": "Sujith R",
+  "department": "Mechanical Engineering",
+  "cabin": "E 207",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "ram-chandra-murthy-kalluri",
+  "name": "Ram Chandra Murthy Kalluri",
+  "department": "Mechanical Engineering",
+  "cabin": "E 214",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "n-anil",
+  "name": "N Anil",
+  "department": "Mathematics",
+  "cabin": "H 002",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "biswanath-dash",
+  "name": "Biswanath Dash",
+  "department": "Humanities and Social Sciences",
+  "cabin": "K 131",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "santanu-prasad-datta",
+  "name": "Santanu Prasad Datta",
+  "department": "Mechanical Engineering",
+  "cabin": "E 106",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "surya-shankar-dan",
+  "name": "Surya Shankar Dan",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "H 233",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "dr-thota-nagaraju",
+  "name": "Thota Nagaraju",
+  "department": "Economics & Finance",
+  "cabin": "K 229",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "rishi-kumar",
+  "name": "Rishi Kumar",
+  "department": "Economics & Finance",
+  "cabin": "K 213",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "barsha-mitra",
+  "name": "Barsha Mitra",
+  "department": "Computer Science & Information Systems",
+  "cabin": "H 125",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "pavan-kumar-penumakala",
+  "name": "Pavan Kumar Penumakala",
+  "department": "Mechanical Engineering",
+  "cabin": "E 217",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "dushyant-kumar-hod",
+  "name": "Dushyant Kumar",
+  "department": "Economics & Finance",
+  "cabin": "K 223",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "mini-thomas-p",
+  "name": "Mini Thomas P",
+  "department": "Economics & Finance",
+  "cabin": "K 230",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "subhrakantapanda",
+  "name": "Subhrakanta Panda",
+  "department": "Computer Science & Information Systems",
+  "cabin": "H 136",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "sunny-kumar-singh",
+  "name": "Sunny Kumar Singh",
+  "department": "Economics & Finance",
+  "cabin": "K 212",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "bheemeshwar-reddy-a",
+  "name": "Bheemeshwar Reddy A",
+  "department": "Economics & Finance",
+  "cabin": "K 206",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "suchismita-satpathy",
+  "name": "Suchismita Satpathy",
+  "department": "Humanities and Social Sciences",
+  "cabin": "K 126",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "vivek-sharma",
+  "name": "Vivek Sharma",
+  "department": "Biological Sciences",
+  "cabin": "B 209",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "trinath-jamma",
+  "name": "Jamma Trinath",
+  "department": "Biological Sciences",
+  "cabin": "B 225",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "lavanya-suresh",
+  "name": "Lavanya Suresh",
+  "department": "Humanities and Social Sciences",
+  "cabin": "K 108",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "pranesh-bhargava",
+  "name": "Pranesh Bhargava",
+  "department": "Humanities and Social Sciences",
+  "cabin": "K 130",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "mithun-mondal",
+  "name": "Mithun Mondal",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "H 214",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "gireesha-t-mohannath",
+  "name": "Gireesha Thipperudrappa Mohannath",
+  "department": "Biological Sciences",
+  "cabin": "B 220",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "subhash-narayan-karbelkar",
+  "name": "Subhash Narayan Karbelkar",
+  "department": "Physics",
+  "cabin": "A 202/1",
+  "official": false,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "bahurudeen-a",
+  "name": "Bahurudeen A",
+  "department": "Civil Engineering",
+  "cabin": "D 223",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "ruchi-jain-dey",
+  "name": "Ruchi Jain Dey",
+  "department": "Biological Sciences",
+  "cabin": "A 115/A",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "piyush-khandelia",
+  "name": "Piyush Khandelia",
+  "department": "Biological Sciences",
+  "cabin": "B 210",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "pragya-komal",
+  "name": "Pragya Komal",
+  "department": "Biological Sciences",
+  "cabin": "A 107",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "radhika-sudha",
+  "name": "Sudha Radhika",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "H 228",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "prasant-samantray",
+  "name": "Prasant Kumar Samantray",
+  "department": "Physics",
+  "cabin": "A 218",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "tanmay-chatterjee",
+  "name": "Tanmay Chatterjee",
+  "department": "Chemistry",
+  "cabin": "B 202",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "jhuma-sen-gupta",
+  "name": "Jhuma Sen Gupta",
+  "department": "Mathematics",
+  "cabin": "H 004",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "harish-vijay-dixit",
+  "name": "Harish Vijay Dixit",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "H 235",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "satyapaul-singh-amarthaluri",
+  "name": "Amarthaluri Satyapaul Singh",
+  "department": "Chemical Engineering",
+  "cabin": "D 204",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "nirmal-jayabalan",
+  "name": "Nirmal Jayabalan",
+  "department": "Pharmacy",
+  "cabin": "B 204",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "swastik-bhattacharya",
+  "name": "Swastik Bhattacharya",
+  "department": "Physics",
+  "cabin": "B 208",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "akash-chaurasiya",
+  "name": "Akash Chaurasiya",
+  "department": "Pharmacy",
+  "cabin": "B 203",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "a-k-jayesh",
+  "name": "Jayesh A K",
+  "department": "Humanities and Social Sciences",
+  "cabin": "K 107",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "jabez-j-christopher",
+  "name": "J Jabez Christopher",
+  "department": "Computer Science & Information Systems",
+  "cabin": "H 109",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "nandini-bhandaru",
+  "name": "B Nandini",
+  "department": "Chemical Engineering",
+  "cabin": "D 201",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "sourav-nandi",
+  "name": "Sourav Nandi",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "H 211",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "santanu-koley",
+  "name": "Santanu Koley",
+  "department": "Mathematics",
+  "cabin": "H 027",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "rajesh-kumar-tripathy",
+  "name": "Rajesh Kumar Tripathy",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "H 234",
+  "official": false,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "ponnalagu-r-n",
+  "name": "R N Ponnalagu",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "H 226",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "aranya-bhuti-bhattacharjee",
+  "name": "Aranya Bhuti Bhattacharjee",
+  "department": "Physics",
+  "cabin": "B 201",
+  "official": false,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "sayan-kanungo",
+  "name": "Sayan Kanungo",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "H 232",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "narasimha-bolloju",
+  "name": "Narasimha Bolloju",
+  "department": "Computer Science & Information Systems",
+  "cabin": "H 128",
+  "official": false,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "deepika",
+  "name": "Deepika",
+  "department": "Mathematics",
+  "cabin": "H 032",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "dr-paresh-saxena",
+  "name": "Paresh Saxena",
+  "department": "Computer Science & Information Systems",
+  "cabin": "H 129",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "ravi-shanker-vidyarthy",
+  "name": "Ravi Shanker Vidyarthy",
+  "department": "Mechanical Engineering",
+  "cabin": "E 104",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "pardha-saradhi-gurugubelli-venkata",
+  "name": "Pardha Saradhi Gurugubelli Venkata",
+  "department": "Mechanical Engineering",
+  "cabin": "E 213/B",
+  "official": false,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "prasanta-kumar-sahu",
+  "name": "Prasanta Kumar Sahu",
+  "department": "Civil Engineering",
+  "cabin": "D 327",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "prof-r-raghunathan",
+  "name": "Rajasekaran Raghunathan",
+  "department": "Economics & Finance",
+  "cabin": "K 208",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "parikshit-parshuram-sahatiya",
+  "name": "Parikshit Parshuram Sahatiya",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "I 215",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "prof-shilpaa-anand",
+  "name": "Shilpaa Anand",
+  "department": "Humanities and Social Sciences",
+  "cabin": "K 118",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "subit-kumar-saha",
+  "name": "Subit Kumar Saha",
+  "department": "Chemistry",
+  "cabin": "B 116",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "rajib-ranjan-maiti",
+  "name": "Rajib Ranjan Maiti",
+  "department": "Computer Science & Information Systems",
+  "cabin": "H 104",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "prashant-k-wali",
+  "name": "Prashant K Wali",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "H 210",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "himanshu-aggarwal",
+  "name": "Himanshu Aggarwal",
+  "department": "Chemistry",
+  "cabin": "B 221",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "debopam-chakraborthy",
+  "name": "Debopam Chakraborty",
+  "department": "Mathematics",
+  "cabin": "I 119",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "piyush-chandra-verma",
+  "name": "Piyush Chandra Verma",
+  "department": "Mechanical Engineering",
+  "cabin": "E 218",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "gujji-murali-mohan-reddy",
+  "name": "Gujji Murali Mohan Reddy",
+  "department": "Mathematics",
+  "cabin": "I 018",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "nirman-ganguly",
+  "name": "Nirman Ganguly",
+  "department": "Mathematics",
+  "cabin": "I 120",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "nivedita-sinha",
+  "name": "Nivedita Sinha",
+  "department": "Economics & Finance",
+  "cabin": "K 205",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "shreya-biswas",
+  "name": "Shreya Biswas",
+  "department": "Economics & Finance",
+  "cabin": "K 204",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "pratyusha-chattopadhyay",
+  "name": "Pratyusha Chattopadhyay",
+  "department": "Mathematics",
+  "cabin": "I 121",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "brajesh-kumar-panigrahi",
+  "name": "Brajesh Kumar Panigrahi",
+  "department": "Mechanical Engineering",
+  "cabin": "D 308",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "manik-gupta",
+  "name": "Manik Gupta",
+  "department": "Computer Science & Information Systems",
+  "cabin": "H 126",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "dipanjan-chakraborty",
+  "name": "Dipanjan Chakraborty",
+  "department": "Computer Science & Information Systems",
+  "cabin": "H 131",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "ankur-bhattacharjee",
+  "name": "Ankur Bhattacharjee",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "H 236",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "sabyasachi-dey",
+  "name": "Sabyasachi Dey",
+  "department": "Mathematics",
+  "cabin": "I 108",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "amol-vuppuluri",
+  "name": "Amol Vuppuluri",
+  "department": "Mechanical Engineering",
+  "cabin": "D 310",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "kundan-kumar-singh",
+  "name": "Kundan Kumar Singh",
+  "department": "Mechanical Engineering",
+  "cabin": "D 309",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "bhargav-kumar",
+  "name": "K Bhargav Kumar",
+  "department": "Mathematics",
+  "cabin": "I 006",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "srimath-tirumala-pallerlamudi-srinivas",
+  "name": "STP Srinivas",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "H 216",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "dr-venkatakrishnan-ramaswamy",
+  "name": "Venkatakrishnan Ramaswamy",
+  "department": "Computer Science & Information Systems",
+  "cabin": "H 133",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "amit-kumar-panda",
+  "name": "Amit Kumar Panda",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "H 204",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "davuluri-subrahmanya-bhima-sankar",
+  "name": "Subrahmanya Bhima Sankar Davuluri",
+  "department": "Physics",
+  "cabin": "B 207",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "pratyush-chakraborty",
+  "name": "Pratyush Chakraborty",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "I 201",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "nijjwal-karak",
+  "name": "Nijjwal Karak",
+  "department": "Mathematics",
+  "cabin": "I 007",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "apurba-das",
+  "name": "Apurba Das",
+  "department": "Computer Science & Information Systems",
+  "cabin": "H 123",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "shuvadeep-maity",
+  "name": "Shuvadeep Maity",
+  "department": "Biological Sciences",
+  "cabin": "A 106",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "kirtimaan-syal",
+  "name": "Kirtimaan Syal",
+  "department": "Biological Sciences",
+  "cabin": "C 208",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "prabakaran-saravanan",
+  "name": "Prabakaran Saravanan",
+  "department": "Mechanical Engineering",
+  "cabin": "D 307",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "rohit-gupta",
+  "name": "Rohit Gupta",
+  "department": "Mathematics",
+  "cabin": "I 008",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "nikumani-choudhury",
+  "name": "Nikumani Choudhury",
+  "department": "Computer Science & Information Systems",
+  "cabin": "H 113",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "arnab-dutta",
+  "name": "Arnab Dutta",
+  "department": "Chemical Engineering",
+  "cabin": "D 216",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "dr-mrinal-k-jagirdar",
+  "name": "Mrinal Ketan Jagirdar",
+  "department": "Mechanical Engineering",
+  "cabin": "D 306",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "subhradeep-pal",
+  "name": "Subhradeep Pal",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "I 203",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "farida-parvez-barbhuiya",
+  "name": "Farida Parvez Barbhuiya",
+  "department": "Mathematics",
+  "cabin": "I 016",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "sajith-p",
+  "name": "Sajith P",
+  "department": "Mathematics",
+  "cabin": "I 017",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "afkham-mir",
+  "name": "Afkham Mir",
+  "department": "Chemical Engineering",
+  "cabin": "D 318",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "dr-raghunath-reddy-m",
+  "name": "Raghunath Reddy Madireddy",
+  "department": "Computer Science & Information Systems",
+  "cabin": "H 130",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "debirupa-mitra",
+  "name": "Debirupa Mitra",
+  "department": "Chemical Engineering",
+  "cabin": "D 213",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "prof-nishith-gupta",
+  "name": "Nishith Gupta",
+  "department": "Biological Sciences",
+  "cabin": "A 101",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "spandanbhattacharya",
+  "name": "Spandan Bhattacharya",
+  "department": "Humanities and Social Sciences",
+  "cabin": "K 132",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "iyman-abrar",
+  "name": "Iyman Abrar",
+  "department": "Chemical Engineering",
+  "cabin": "D 322",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "abhishek-sarkar",
+  "name": "Abhishek Sarkar",
+  "department": "Mechanical Engineering",
+  "cabin": "E 117",
+  "official": false,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "raghu-piska",
+  "name": "P Raghu",
+  "department": "Civil Engineering",
+  "cabin": "D 116",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "chanchal-chakraborty",
+  "name": "Chanchal Chakraborty",
+  "department": "Chemistry",
+  "cabin": "B 114",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "sayan-ghosh",
+  "name": "Sayan Ghosh",
+  "department": "Mathematics",
+  "cabin": "H 024",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "nilanjan-dey",
+  "name": "Nilanjan Dey",
+  "department": "Chemistry",
+  "cabin": "B 106",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "srinivas-prasad-k",
+  "name": "K Srinivasa Prasad",
+  "department": "Pharmacy",
+  "cabin": "A 006",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "ramendra-kishor-pal",
+  "name": "Ramendra Kishor Pal",
+  "department": "Chemical Engineering",
+  "cabin": "D 321",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "arijit-mukherjee",
+  "name": "Arijit Mukherjee",
+  "department": "Chemistry",
+  "cabin": "B 222",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "s-gurunarayanan",
+  "name": "S Gurunarayanan",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "H 201",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "vijay-kumar-tadakamalla",
+  "name": "Vijay Kumar Tadakamalla",
+  "department": "Humanities and Social Sciences",
+  "cabin": "K 128",
+  "official": false,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "vivekananda-mukherjee",
+  "name": "Vivekananda Mukherjee",
+  "department": "Economics & Finance",
+  "cabin": "K 214",
+  "official": false,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "abhijeet-rajendra-joshi",
+  "name": "Abhijeet Rajendra Joshi",
+  "department": "Pharmacy",
+  "cabin": "A 007",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "joyjit-mukherjee",
+  "name": "Joyjit Mukherjee",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "H 230",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "sameera-muhamed-salam",
+  "name": "Sameera Muhamed Salam",
+  "department": "Computer Science & Information Systems",
+  "cabin": "H 107",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "mahipal-reddy-benjaram",
+  "name": "Mahipal Reddy Benjaram",
+  "department": "Chemistry",
+  "cabin": "B 105",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "aritra-mukherjee",
+  "name": "Aritra Mukherjee",
+  "department": "Computer Science & Information Systems",
+  "cabin": "H 110",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "sayan-das",
+  "name": "Sayan Das",
+  "department": "Mechanical Engineering",
+  "cabin": "D 304",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "abhijit-das",
+  "name": "Abhijit Das",
+  "department": "Computer Science & Information Systems",
+  "cabin": "H 112",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "supratim-ghosh",
+  "name": "Supratim Ghosh",
+  "department": "Biological Sciences",
+  "cabin": "A 105",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "satya-narayan-guin",
+  "name": "Satya Narayan Guin",
+  "department": "Chemistry",
+  "cabin": "C 231",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "aneesh-sreevallabh-chivukula",
+  "name": "Aneesh Srivallabh Chivukula",
+  "department": "Computer Science & Information Systems",
+  "cabin": "H 114",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "jayaprakash-k-s",
+  "name": "Jayaprakash K S",
+  "department": "Mechanical Engineering",
+  "cabin": "D 326",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "sushil-bhunia",
+  "name": "Sushil Bhunia",
+  "department": "Mathematics",
+  "cabin": "I 118",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "tony-sebastian",
+  "name": "Tony Sebastian",
+  "department": "Humanities and Social Sciences",
+  "cabin": "K 116",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "jay-kamlesh-dave",
+  "name": "Dave Jay Kamlesh",
+  "department": "Computer Science & Information Systems",
+  "cabin": "H 111",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "amartya-sanyal",
+  "name": "Amartya Sanyal",
+  "department": "Biological Sciences",
+  "cabin": "C 233",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "dr-prajna-devi-upadhyay",
+  "name": "Prajna Devi Upadhyay",
+  "department": "Computer Science & Information Systems",
+  "cabin": "H 124",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "harsh-mittal",
+  "name": "Harsh Mittal",
+  "department": "Humanities and Social Sciences",
+  "cabin": "K 101",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "subhadeep-roy",
+  "name": "Subhadeep Roy",
+  "department": "Physics",
+  "cabin": "B 205",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "ishantsharma",
+  "name": "Ishant Sharma",
+  "department": "Civil Engineering",
+  "cabin": "D 305",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "akshay-gundla",
+  "name": "Akshay Gundla",
+  "department": "Civil Engineering",
+  "cabin": "D 328",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "rickmoy-samanta",
+  "name": "Rickmoy Samanta",
+  "department": "Physics",
+  "cabin": "C 232",
+  "official": false,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "raghuram-ammavajjala",
+  "name": "Sesha Sai Raghuram ammavajjala",
+  "department": "Civil Engineering",
+  "cabin": "D 122",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "arnab-guha",
+  "name": "Arnab Guha",
+  "department": "Mechanical Engineering",
+  "cabin": "D 303",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "suvadip-das",
+  "name": "Suvadip Das",
+  "department": "Physics",
+  "cabin": "D 214",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "tanay-nag",
+  "name": "Tanay Nag",
+  "department": "Physics",
+  "cabin": "D 323",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "kavi-devraj",
+  "name": "Kavi Devraj",
+  "department": "Biological Sciences",
+  "cabin": "A 114",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "anakhi-hazarika",
+  "name": "Anakhi Hazarika",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "H 217",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "sravanibharandev",
+  "name": "Sravani Bharandev",
+  "department": "Economics & Finance",
+  "cabin": "K 233",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "ravikiran-y",
+  "name": "Ravikiran Yeleswarapu",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "I 202",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "pralokkumar-samanta",
+  "name": "Pralok Kumar Samanta",
+  "department": "Chemistry",
+  "cabin": "B 115",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "chmohanrao",
+  "name": "Mohan Rao Chintalagiri",
+  "department": "Biological Sciences",
+  "cabin": "A 117",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "balasubramanian",
+  "name": "Balasubramanian Malayappan",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "H 239",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "vijaykumar-dn",
+  "name": "Vijay Kumar Nimbarte",
+  "department": "Pharmacy",
+  "cabin": "J 113",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "subrahmanyam-acv",
+  "name": "Venkata Subrahmanyam Appakayala Chenchu",
+  "department": "Economics & Finance",
+  "cabin": "K 232",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "dr-abhradeep-majumder",
+  "name": "Abhradeep Majumder",
+  "department": "Civil Engineering",
+  "cabin": "D 302",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "dr-pranay-agarwal",
+  "name": "Pranay Agarwal",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "H 212",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "pritesh-kumar-yadav",
+  "name": "Pritesh Kumar Yadav",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "H 227",
+  "official": false,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "m-rama-manohara-babu",
+  "name": "Rama Manohara Babu M",
+  "department": "Mechanical Engineering",
+  "cabin": "E 203",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "dr-akanksha-rathore",
+  "name": "Akanksha Rathore",
+  "department": "Computer Science & Information Systems",
+  "cabin": "H 116",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "dr-abhishek-saha",
+  "name": "Abhishek Saha",
+  "department": "Chemistry",
+  "cabin": "J 211",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "dr-sk-masum-nawaz",
+  "name": "Sk Masum Nawaz",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "I 225",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "dr-sourav-chowdhury",
+  "name": "Sourav Chowdhury",
+  "department": "Biological Sciences",
+  "cabin": "J 109",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "dr-debanjan-polley",
+  "name": "Debanjan Polley",
+  "department": "Physics",
+  "cabin": "A 203",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "dr-soumyananda-chakraborti",
+  "name": "Soumyananda Chakraborti",
+  "department": "Biological Sciences",
+  "cabin": "J 110",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "dr-arindam-kushagra",
+  "name": "Arindam Kushagra",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "I 218",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "dr-nitish-kumar-gupta",
+  "name": "Nitish Kumar Gupta",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "H 219",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "dr-bandhan-bandhu-majumdar",
+  "name": "Bandhan Bandhu Majumdar",
+  "department": "Civil Engineering",
+  "cabin": "D 320",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "dr-neha-tak",
+  "name": "Neha Tak",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "I 220",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "naveenkumar-shrivastava",
+  "name": "Naveen Kumar Shrivastava",
+  "department": "Mechanical Engineering",
+  "cabin": "E 109",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "dr-satyanarayana-subrahmanyam",
+  "name": "Satyanarayana Subrahmanyam",
+  "department": "Pharmacy",
+  "cabin": "I 205",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "dr-sk-aziz-ali",
+  "name": "SK Aziz Ali",
+  "department": "Computer Science & Information Systems",
+  "cabin": "H 115",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "dr-suryoday-prodhan",
+  "name": "Suryoday Prodhan",
+  "department": "Chemistry",
+  "cabin": "J 112",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "dr-madhavi-jha",
+  "name": "Madhavi Jha",
+  "department": "Humanities and Social Sciences",
+  "cabin": "K 207",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "prof-bibhas-roy",
+  "name": "Bibhas Roy",
+  "department": "Biological Sciences",
+  "cabin": "J 125",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "kunaljeetroy",
+  "name": "Kunaljeet Roy",
+  "department": "Humanities and Social Sciences",
+  "cabin": "K 104",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "prof-kanika-monga",
+  "name": "Kanika",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "I 219",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "madhushree-chakrabarty",
+  "name": "Madhushree Chakrabarty",
+  "department": "Humanities and Social Sciences",
+  "cabin": "K 109",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "prof-ketaki-deepak-belsare",
+  "name": "Ketaki Deepak Belsare",
+  "department": "Pharmacy",
+  "cabin": "J 101",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "prof-debajit-bora",
+  "name": "Debajit Bora",
+  "department": "Humanities and Social Sciences",
+  "cabin": "K 217",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "manabendra-kuiri",
+  "name": "Manabendra Kuiri",
+  "department": "Physics",
+  "cabin": "I 226",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "ufaque-paiker",
+  "name": "Ufaque Paiker",
+  "department": "Humanities and Social Sciences",
+  "cabin": "K 209",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "muhammed-sajid",
+  "name": "Muhammed Sajid N",
+  "department": "Economics & Finance",
+  "cabin": "K 227",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "srinivas-appari",
+  "name": "Srinivas Appari",
+  "department": "Chemical Engineering",
+  "cabin": "D 218",
+  "official": false,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "prof-meera-kumari",
+  "name": "Meera Kumari",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "H 215",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "prof-gundra-satheesh-reddy",
+  "name": "Satheesh Reddy Gundra",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "H 240",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "prof-sudipta-maiti",
+  "name": "Sudipta Maiti",
+  "department": "Biological Sciences",
+  "cabin": "J 126",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "adildar",
+  "name": "Mohammad Adil Dar",
+  "department": "Civil Engineering",
+  "cabin": "D 120",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "swatihait",
+  "name": "Swati Rani Hait",
+  "department": "Mathematics",
+  "cabin": "H 028",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "shrikanthrameshmulay",
+  "name": "Shrikant Mulay",
+  "department": "Pharmacy",
+  "cabin": "J 103",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "sutaparoy",
+  "name": "Sutapa Roy",
+  "department": "Physics",
+  "cabin": "I 217",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "lalit-kumar",
+  "name": "Lalit Kumar",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "H 235",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "bidisha-banerjee",
+  "name": "Bidisha Banerjee",
+  "department": "Humanities and Social Sciences",
+  "cabin": "K 110",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "sarbani-banerjee-belur",
+  "name": "Sarbani Banerjee Belur",
+  "department": "Humanities and Social Sciences",
+  "cabin": "K 120",
+  "official": false,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "rsubrahamanayam",
+  "name": "Subrahmanyam R",
+  "department": "Economics & Finance",
+  "cabin": "I 205",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "utkarshkumar",
+  "name": "Utkarsh Kumar",
+  "department": "Economics & Finance",
+  "cabin": "K 226",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "prof-krishanuray",
+  "name": "Krishanu Ray",
+  "department": "Biological Sciences",
+  "cabin": "J 127",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "hrishikesh-terdalkar",
+  "name": "Hrishikesh Terdalkar",
+  "department": "Computer Science & Information Systems",
+  "cabin": "H 108",
+  "official": false,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "anjana-krishna-s",
+  "name": "Anjana Krishna S",
+  "department": "Humanities and Social Sciences",
+  "cabin": "K 210",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "prajakta-bedekar",
+  "name": "Prajakta Bedekar",
+  "department": "Mathematics",
+  "cabin": "H 019",
+  "official": false,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "prof-nancy-varshney",
+  "name": "Nancy Varshney",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "H 218",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "bhaswati-chakraborty",
+  "name": "Bhaswati Chakraborty",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "H 225",
+  "official": false,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "aswinvinodmuthachikavil",
+  "name": "Aswin Vinod M",
+  "department": "Chemical Engineering",
+  "cabin": "D 319/B",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "pankajkumar",
+  "name": "Pankaj Kumar",
+  "department": "Mechanical Engineering",
+  "cabin": "J 123",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "profamritachakraborty",
+  "name": "Amrita Chakraborty",
+  "department": "Chemistry",
+  "cabin": "C 234",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "profarupratanpaul",
+  "name": "Arup Ratan Paul",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "I 207",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "ashokkumarv",
+  "name": "Ashok Kumar Vaikuntam",
+  "department": "Mathematics",
+  "cabin": "I 206",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "subhajit-karmakar",
+  "name": "Subhajit Karmakar",
+  "department": "Electrical & Electronics Engineering",
+  "cabin": "I 117",
+  "official": false,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ },
+ {
+  "id": "tulasimohanmolli",
+  "name": "Tulasi Mohan Molli",
+  "department": "Computer Science & Information Systems",
+  "cabin": "H 134",
+  "official": true,
+  "source": "Find My Prof (BITS login required)",
+  "sourceUrl": "https://findmyprofbphc.vercel.app/professors",
+  "fetchedAt": "2026-12-26T06:52:28.783Z"
+ }
+]

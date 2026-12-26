@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en" data-mode="morning">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BITS Pilani Hyderabad Campus, 3D map</title>
+<meta name="description" content="Interactive 3D map of the BITS Pilani Hyderabad Campus: buildings, faculty cabins and walking directions.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M4 12 16 5l12 7v13H4z' fill='%239c3b22'/%3E%3Cpath d='M13 25v-8h6v8z' fill='%23ffc46b'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.24.2/dist/maplibre-gl.css" integrity="sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK" crossorigin="anonymous">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="map" role="region" aria-label="3D campus map"></div>
+
+<div id="loading" role="status"><div class="loading-card"><span class="spinner" aria-hidden="true"></span><p>Loading the campus and satellite imagery</p></div></div>
+
+<main id="panel" class="glass" data-sheet="peek" aria-label="Campus guide">
+  <button id="handle" type="button" aria-expanded="false" aria-controls="view" aria-label="Expand panel"><span aria-hidden="true"></span></button>
+  <header>
+    <h1>Hyderabad Campus</h1>
+    <p>BITS Pilani, unofficial map</p>
+  </header>
+  <div class="field search">
+    <label for="search" class="sr-only">Search buildings, departments, places and professors</label>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+    <input id="search" type="text" autocomplete="off" spellcheck="false" placeholder="Professor, building, department">
+  </div>
+  <div id="filters" role="group" aria-label="Show only these categories"></div>
+  <section id="view" tabindex="-1" aria-label="Details"></section>
+</main>
+
+<div id="controls" role="group" aria-label="Map controls">
+  <div class="glass segmented" role="group" aria-label="Time of day">
+    <button type="button" data-mode="morning" aria-pressed="true">Morning</button>
+    <button type="button" data-mode="night" aria-pressed="false">Night</button>
+  </div>
+  <div class="glass buttons">
+    <button type="button" id="toggle-3d" aria-pressed="true" aria-label="3D view" title="Switch between 2D and 3D">3D</button>
+    <button type="button" data-act="reset" aria-label="Reset view" title="Reset view"><svg viewBox="0 0 24 24"><path d="M4 11.5 12 5l8 6.5M6.5 10v9h11v-9"/></svg></button>
+    <button type="button" data-act="zoomIn" aria-label="Zoom in" title="Zoom in"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+    <button type="button" data-act="zoomOut" aria-label="Zoom out" title="Zoom out"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+    <button type="button" data-act="rotateLeft" aria-label="Rotate left" title="Rotate left"><svg viewBox="0 0 24 24"><path d="M5 5v5h5M5.5 10A7.5 7.5 0 1 1 5 14"/></svg></button>
+    <button type="button" data-act="rotateRight" aria-label="Rotate right" title="Rotate right"><svg viewBox="0 0 24 24"><path d="M19 5v5h-5M18.5 10A7.5 7.5 0 1 0 19 14"/></svg></button>
+    <button type="button" data-act="tiltUp" aria-label="Tilt towards the horizon" title="Tilt towards the horizon"><svg viewBox="0 0 24 24"><path d="M3 17h18L16.5 9h-9zM12 6V2.5M10 4l2-2 2 2"/></svg></button>
+    <button type="button" data-act="tiltDown" aria-label="Tilt towards overhead" title="Tilt towards overhead"><svg viewBox="0 0 24 24"><path d="M3 15h18L16.5 7h-9zM12 18v3.5M10 20l2 2 2-2"/></svg></button>
+  </div>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<footer id="attribution" class="glass">
+  <span>Map data &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> (<a href="https://opendatacommons.org/licenses/odbl/" target="_blank" rel="noopener">ODbL</a>)</span>
+  <span id="imagery-credit">Imagery: Esri, Maxar, Earthstar Geographics</span>
+  <span>Places: <a href="https://swd.bits-hyderabad.ac.in/app/campus-map" target="_blank" rel="noopener">SWD campus map</a></span>
+  <span>Faculty: <a href="https://www.bits-pilani.ac.in/faculty/?campus=hyderabad" target="_blank" rel="noopener">BITS Pilani directory</a>, <a href="https://findmyprofbphc.vercel.app/professors" target="_blank" rel="noopener">Find My Prof</a></span>
+  <span><a href="https://maplibre.org/" target="_blank" rel="noopener">MapLibre</a></span>
+</footer>
+
+<noscript>This map needs JavaScript.</noscript>
+<script src="https://cdn.jsdelivr.net/npm/maplibre-gl@5.24.2/dist/maplibre-gl.js" integrity="sha384-X6kbdejl82fAIaiA17OIV7LfhWyT6rQvwuUjE6h1+vcrMM+DMjVkzy6lgHDrNksF" crossorigin="anonymous"></script>
+<script src="data/campus.js"></script>
+<script src="data/paths.js"></script>
+<script src="data/professors.js"></script>
+<script src="js/router.js"></script>
+<script src="js/scene.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
